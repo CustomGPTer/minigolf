@@ -1,12 +1,9 @@
-Mini Golf 1.0.0: mini golf on your phone, alone or with friends nearby.
+Mini Golf 1.1.0: build your own holes, share them, and play in eight languages.
 
-- **Touch, pull back and let go.** A ring on the felt shows how far the ball would roll.
-- **36 holes in four worlds,** with windmills, ramps, moving gates, ice and water. Each has a normal cup and a harder Pro cup, and a ball going too fast skips over it.
-- **Play together.** Up to eight of you putt at the same time, each on your own phone, over the same Wi-Fi or a hotspot. Friends without the app scan a code and play in their browser, iPhones included.
-- **Or on one phone,** passing it round between up to four people, or against computer players at four levels.
-- **Six ways to play.** Classic, party with pranks, teams, knockout, a solo tour with 108 stars, and a new hole every day.
-- **32 balls, trails, putters and flags to win** by playing, a ghost of your best go to race, and rounds you can carry on another day.
+- **Build your own holes.** Draw the felt with a finger, drop in windmills, loops, ramps, sand, water and more, and play it straight away. The computer plays it too and sets the par.
+- **Share them.** A friend points their camera at the code or opens your link. The whole hole is inside it, so nothing is uploaded.
+- **Make a round of them.** Up to 18 of your own holes in one round, alone or with everyone.
+- **Show them on the TV.** Send a hole to Mini Golf TV 1.1.0 on the same Wi-Fi and play it on the big screen.
+- **Eight languages.** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. The game follows your phone's language, or choose one in Settings.
 
-Android 8 or later. Works with no internet. Free, with no adverts and no tracking.
-
-Details and downloads: https://torusapps.com/minigolf/
+Your players, results and rewards are kept.
