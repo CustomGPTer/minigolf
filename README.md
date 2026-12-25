@@ -8,10 +8,11 @@
 
 <p align="center"><img src="screens/minigolf-1.webp" width="230" alt="The front page"> <img src="screens/minigolf-2.webp" width="230" alt="Pulling back to putt through the windmill"> <img src="screens/minigolf-3.webp" width="230" alt="The whole hole from above"></p>
 <p align="center"><img src="screens/minigolf-4.webp" width="230" alt="A party on Seaside Pier, with pranks in play"> <img src="screens/minigolf-5.webp" width="230" alt="A game open to friends, with its letters and code"> <img src="screens/minigolf-6.webp" width="230" alt="The solo tour's 36 holes"></p>
+<p align="center"><img src="screens/minigolf-7.webp" width="230" alt="Building a hole with a finger"> <img src="screens/minigolf-8.webp" width="230" alt="Your own holes"> <img src="screens/minigolf-9.webp" width="230" alt="Sharing a hole with a code"></p>
 
 ## About Mini Golf
 
-Mini Golf is a miniature golf game for your phone: touch, pull back and let go. Play 36 holes in four worlds, with windmills, ramps, moving gates, ice and water. Play on your own, against computer players, by passing one phone round, or with up to eight friends on their own phones over the same Wi-Fi, all putting at once. There's party mode with pranks, teams, knockout, a solo tour with 108 stars and a new hole every day. It works with no internet, with no adverts, no account and nothing to buy.
+Mini Golf is a miniature golf game for your phone: touch, pull back and let go. Play 36 holes in four worlds, with windmills, ramps, moving gates, ice and water. Play on your own, against computer players, by passing one phone round, or with up to eight friends on their own phones over the same Wi-Fi, all putting at once. Build your own holes with a finger and share them with a code or a link. There's party mode with pranks, teams, knockout, a solo tour with 108 stars and a new hole every day. It works with no internet, with no adverts, no account and nothing to buy.
 
 ### Made for your thumb
 
@@ -27,6 +28,15 @@ Mini Golf is a miniature golf game for your phone: touch, pull back and let go. 
 - **Frost Peak:** Ice, penguins and snow that takes the pace off.
 - **Clockwork Works:** Gates, lifts, belts and pistons that keep perfect time.
 - **Pro cups:** Every hole has a second, harder place for the cup, opened with stars from the solo tour.
+
+### Build your own holes
+
+- **Draw it with a finger:** One stroke from the tee to the cup makes a hole. Draw again to add more felt, then bend it, widen it or pull it longer.
+- **20 pieces to drop in:** Windmills, loops, ramps, sand, ice, water, gates, pipes, moving belts and more, all working as they do on our own courses.
+- **Ready straight away:** The computer plays your hole, sets its par and tells you if there's no way through to the cup.
+- **Share it with a code or a link:** The whole hole is inside the code, so nothing is uploaded and it never runs out. Friends can look at it in a browser and play it in the app.
+- **Make a round of them:** Up to 18 of your own holes in one round, alone or with everyone. Friends can keep the holes they liked.
+- **Show it on the TV:** With [Mini Golf TV](https://torusapps.com/minigolftv/) on the same Wi-Fi, send your hole over and play it on the big screen.
 
 ### Playing together
 
@@ -56,6 +66,7 @@ Mini Golf is a miniature golf game for your phone: touch, pull back and let go. 
 - **Upright, sideways or on a tablet:** Every screen is laid out for the way you're holding it, on phones, foldables and tablets.
 - **Detail that adjusts itself:** The picture is drawn in 3D as you play, and the game turns the detail down by itself if a phone can't keep up.
 - **Easier to see:** Every ball has its own colour and its own marking. Less movement steadies the view, and larger text sizes work throughout.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. The game follows your phone's language, or choose one in Settings.
 
 ## Download the Mini Golf APK
 
@@ -63,7 +74,7 @@ Mini Golf is a miniature golf game for your phone: touch, pull back and let go. 
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/minigolf/releases).
 - **Needs:** Android 8 or later. **Works on:** phones, foldables and tablets.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
-- **On the TV:** [Mini Golf TV](https://torusapps.com/minigolftv/) puts the course on an Android TV, with everyone's phone as their putter.
+- **On the TV:** [Mini Golf TV](https://torusapps.com/minigolftv/) puts the course on an Android TV, with everyone's phone as their putter, and plays the holes you build here.
 
 ## Privacy
 
