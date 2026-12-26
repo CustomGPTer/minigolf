@@ -1,5 +1,10 @@
-Mini Golf 1.1.3: a short note on zooming.
+Mini Golf 1.1.4: every cup is properly round and open.
 
-- **Zoom.** Your first game now shows you how to zoom in and out with two fingers. Tap Got it, or just zoom, and it goes away. If you're updating, you'll see it once too.
+- **Cups.** On ten holes, the green was covering part of the cup. All 36 holes are put right, for the ordinary cup and the Pro one.
+- **Rims.** Cups now have a clean white rim, so they're easier to see.
+- **Your own holes.** Cups and pipes close together are cut out properly too.
+- **The Bowl** no longer has snow in the bottom of its cups, and on **Clock Face** a yellow mark no longer lies across the Pro cup.
 
 Your players, results, holes and rewards are kept.
+
+More: https://torusapps.com/minigolf/
