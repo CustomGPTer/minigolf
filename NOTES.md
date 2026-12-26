@@ -1,9 +1,10 @@
-Mini Golf 1.1.0: build your own holes, share them, and play in eight languages.
+Mini Golf 1.1.1: a repair release after a full check of the game.
 
-- **Build your own holes.** Draw the felt with a finger, drop in windmills, loops, ramps, sand, water and more, and play it straight away. The computer plays it too and sets the par.
-- **Share them.** A friend points their camera at the code or opens your link. The whole hole is inside it, so nothing is uploaded.
-- **Make a round of them.** Up to 18 of your own holes in one round, alone or with everyone.
-- **Show them on the TV.** Send a hole to Mini Golf TV 1.1.0 on the same Wi-Fi and play it on the big screen.
-- **Eight languages.** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. The game follows your phone's language, or choose one in Settings.
+- **Course maker.** A pipe with its way out right on top of its way in no longer closes the app, and pipes that lead back into each other no longer freeze the game.
+- **Your own holes.** A ball holed with the seventh and last stroke now counts, and your best is kept as soon as you're in the cup.
+- **Playing together.** A friend's results are never counted twice. Teams, party and knockout start only with players whose phones are in touch.
+- **Today's hole.** It changes at midnight even if Mini Golf is left open, and still counts on a friend's phone if you finish just after midnight.
+- **Smoother and lighter.** Steadier on phones that change how often their screen refreshes. Changing Detail no longer uses up graphics memory, and Mini Golf stops looking for games when it isn't on the screen.
+- The music comes back after a phone call.
 
-Your players, results and rewards are kept.
+Your players, results, holes and rewards are kept.
