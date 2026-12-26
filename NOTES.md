@@ -1,10 +1,10 @@
-Mini Golf 1.1.1: a repair release after a full check of the game.
+Mini Golf 1.1.2: a second repair release, after another full check of the game.
 
-- **Course maker.** A pipe with its way out right on top of its way in no longer closes the app, and pipes that lead back into each other no longer freeze the game. A hole you've removed stays removed.
-- **Your own holes.** A ball holed with the seventh and last stroke now counts, and your best is kept as soon as you're in the cup.
-- **Playing together.** A friend's results are never counted twice. Teams, party and knockout start only with players whose phones are in touch.
-- **Today's hole.** It changes at midnight even if Mini Golf is left open, and still counts on a friend's phone if you finish just after midnight.
-- **Smoother and lighter.** Steadier on phones that change how often their screen refreshes. Changing Detail no longer uses up graphics memory, and Mini Golf stops looking for games when it isn't on the screen.
-- The music comes back after a phone call.
+- **Pipes.** A pipe with its way out just short of its own way in no longer freezes the game.
+- **Friends in a browser.** Older phones show the ball and the whole course again, and the pictures to choose from are the right size.
+- **Course maker.** The par is worked out straight after you move a piece, however long you've been dragging it. The biggest holes can be kept and shared, and a crowded hole is ready to look at several times sooner. A new name is kept when you clear the hole.
+- **Balls that bump.** The putt shown again is always the one that went in, at the right moment.
+- **Languages.** Players keep their names as typed, and Last played is in the language you've chosen.
+- A damaged save can no longer stop Mini Golf from opening.
 
 Your players, results, holes and rewards are kept.
